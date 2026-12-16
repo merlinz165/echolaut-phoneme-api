@@ -1,0 +1,11 @@
+[project]
+name = "echolaut-phoneme-api"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi==0.141.1", "uvicorn==0.52.4", "onnxruntime==1.32.0",
+  "soundfile==0.14.0", "numpy==2.5.5",
+]
+
+[tool.uv]
+constraint-dependencies = ["protobuf==7.36.2", "packaging==26.3", "flatbuffers==25.12.19"]

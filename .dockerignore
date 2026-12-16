@@ -1,0 +1,15 @@
+**
+!api.py
+!core/
+!core/*.py
+!scripts/
+!scripts/*.py
+!tests/
+!tests/*.py
+!*.md
+!LICENSE
+!pyproject.toml
+!uv.lock
+!.dockerignore
+!.gitignore
+!Dockerfile
