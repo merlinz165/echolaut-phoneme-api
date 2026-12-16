@@ -13,3 +13,10 @@
 !.dockerignore
 !.gitignore
 !Dockerfile
+!core/german/
+!core/german/*.py
+!runtimes/
+!runtimes/german/
+!runtimes/german/pyproject.toml
+!runtimes/german/uv.lock
+!APACHE-2.0.txt
